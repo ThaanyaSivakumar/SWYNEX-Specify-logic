@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,16 rows accepted; y and q match expected_output; synchronous reset check passes,16 rows accepted; 16 of 16 rows PASS; q held 1 before edge and was 0 after; TOTAL FAILURES: 0,PASS,evidence/T01_input_check.log; evidence/T01_simulation.log
+T02,Missing or empty input,Rejected naming the blank field; exit code 1,REJECTED S01: input_b: missing value; exit code 1,PASS,evidence/T02_missing_input.log
+T03,Constraint violation,Rejected because reset=1 must give 0; exit code 1,REJECTED S02: expected_output=1 but specification gives 0; exit code 1,PASS,evidence/T03_reset_violation.log

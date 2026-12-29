@@ -1,0 +1,21 @@
+VCD info: dumpfile evidence/waveform.vcd opened for output.
+row 1: reset=0 enable=0 a=0 b=0 expected=0 y=0 q=0 PASS
+row 2: reset=0 enable=0 a=0 b=1 expected=0 y=0 q=0 PASS
+row 3: reset=0 enable=0 a=1 b=0 expected=0 y=0 q=0 PASS
+row 4: reset=0 enable=0 a=1 b=1 expected=0 y=0 q=0 PASS
+row 5: reset=0 enable=1 a=0 b=0 expected=0 y=0 q=0 PASS
+row 6: reset=0 enable=1 a=0 b=1 expected=0 y=0 q=0 PASS
+row 7: reset=0 enable=1 a=1 b=0 expected=0 y=0 q=0 PASS
+row 8: reset=0 enable=1 a=1 b=1 expected=1 y=1 q=1 PASS
+row 9: reset=1 enable=0 a=0 b=0 expected=0 y=0 q=0 PASS
+row 10: reset=1 enable=0 a=0 b=1 expected=0 y=0 q=0 PASS
+row 11: reset=1 enable=0 a=1 b=0 expected=0 y=0 q=0 PASS
+row 12: reset=1 enable=0 a=1 b=1 expected=0 y=0 q=0 PASS
+row 13: reset=1 enable=1 a=0 b=0 expected=0 y=0 q=0 PASS
+row 14: reset=1 enable=1 a=0 b=1 expected=0 y=0 q=0 PASS
+row 15: reset=1 enable=1 a=1 b=0 expected=0 y=0 q=0 PASS
+row 16: reset=1 enable=1 a=1 b=1 expected=0 y=0 q=0 PASS
+sync reset, before edge: q=1 (expected 1)
+sync reset, after edge:  q=0 (expected 0)
+TOTAL FAILURES: 0
+tb/tb_specify_logic.v:37: $finish called at 186 (1ns)
